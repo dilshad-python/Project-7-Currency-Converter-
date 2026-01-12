@@ -1,0 +1,51 @@
+Argentine Peso	15.419612	0.064852
+Australian Dollar	0.017502	57.135179
+Bahraini Dinar	0.004291	233.041594
+Botswana Pula	0.155471	6.432067
+Brazilian Real	0.061892	16.157281
+British Pound	0.008452	118.311041
+Bruneian Dollar	0.014658	68.222314
+Bulgarian Lev	0.019160	52.192750
+Canadian Dollar	0.015717	63.625375
+Chilean Peso	11.055157	0.090456
+Chinese Yuan Renminbi	0.081388	12.286834
+Colombian Peso	45.975266	0.021751
+Czech Koruna	0.240470	4.158525
+Danish Krone	0.073131	13.674145
+Emirati Dirham	0.041912	23.859398
+Euro	0.009796	102.080146
+Hong Kong Dollar	0.088961	11.240915
+Hungarian Forint	3.889043	0.257133
+Icelandic Krona	1.400930	0.713812
+Indonesian Rupiah	186.363360	0.005366
+Iranian Rial	480.053647	0.002083
+Israeli Shekel	0.037910	26.378357
+Japanese Yen	1.679215	0.595516
+Kazakhstani Tenge	6.144292	0.162753
+Kuwaiti Dinar	0.003487	286.758038
+Libyan Dinar	0.061858	16.165951
+Malaysian Ringgit	0.048150	20.768498
+Mauritian Rupee	0.525266	1.903797
+Mexican Peso	0.212932	4.696332
+Nepalese Rupee	1.600750	0.624707
+New Zealand Dollar	0.019458	51.391690
+Norwegian Krone	0.115139	8.685123
+Omani Rial	0.004392	227.705947
+Pakistani Rupee	3.227688	0.309819
+Philippine Peso	0.651638	1.534594
+Polish Zloty	0.041768	23.941622
+Qatari Riyal	0.041541	24.072428
+Romanian New Leu	0.049643	20.143946
+Russian Ruble	0.917488	1.089932
+Saudi Arabian Riyal	0.042797	23.366304
+Singapore Dollar	0.014658	68.222314
+South African Rand	0.201984	4.950875
+South Korean Won	15.825948	0.063187
+Sri Lankan Rupee	3.450100	0.289847
+Swedish Krona	0.108460	9.219994
+Swiss Franc	0.009139	109.424421
+Taiwan New Dollar	0.348422	2.870086
+Thai Baht	0.369459	2.706661
+Trinidadian Dollar	0.077517	12.900366
+Turkish Lira	0.468427	2.134802
+US Dollar	0.011412	87.623639
